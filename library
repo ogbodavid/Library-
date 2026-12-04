@@ -1,0 +1,20 @@
+from pydoc import text
+from tkinter import Entry, Label,Tk, Button, StringVar
+import tkinter as tk
+from tkinter import ttk
+
+window = Tk()
+window.title('dict 2')
+window.geometry('500x250')
+
+entry = Entry(window)
+entry.pack()
+
+result=StringVar()
+result_label=(
+    Label(window,textvariable=result))
+result_label.pack()
+
+button = Button(window, text='translate', command=lambda: search_word())
+button.pack()
+window.mainloop()
